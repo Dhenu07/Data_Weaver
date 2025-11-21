@@ -1,0 +1,341 @@
+2025-11-07 14:54:29,351 - INFO - Session started: 2025-11-07 14:54:29
+2025-11-07 14:54:29,356 - INFO - Log file created at: logs\dataweaver_2025-11-07_14-54-29.log
+2025-11-07 14:54:29,363 - INFO - ✅ [bold green]ReportGenerator initialized with output directory: output[/bold green]
+2025-11-07 14:54:29,366 - INFO - ✅ [bold green]Starting DataWeaver (MVC)...[/bold green]
+2025-11-07 14:55:39,275 - INFO - ✅ [bold green]Loaded file employees.csv with shape (30, 7)[/bold green]
+2025-11-07 14:55:39,277 - INFO - ✅ [bold green]Loaded file: C:/Users/DhenuDuraisamy/OneDrive - ValueMomentum, Inc/DataWeaver_MVC/data/employees.csv[/bold green]
+2025-11-07 14:55:39,330 - INFO - ✅ [bold green]Column 'Joining_Date' parsed as datetime (converted 28).[/bold green]
+2025-11-07 14:55:39,337 - INFO - ✅ [bold green]Column 'Salary' casted to numeric (converted 29).[/bold green]
+2025-11-07 14:55:39,343 - INFO - ✅ [bold green]Column 'Experience' casted to numeric (converted 29).[/bold green]
+2025-11-07 14:55:39,349 - INFO - ✅ [bold green]Column 'Score' casted to numeric (converted 26).[/bold green]
+2025-11-07 14:55:39,371 - INFO - ✅ [bold green]Filled numeric column 'Salary' missing with mean=59517.24137931035[/bold green]
+2025-11-07 14:55:39,375 - INFO - ✅ [bold green]Filled numeric column 'Experience' missing with mean=3.2758620689655173[/bold green]
+2025-11-07 14:55:39,378 - INFO - ✅ [bold green]Filled numeric column 'Score' missing with mean=85.92307692307692[/bold green]
+2025-11-07 14:55:39,387 - INFO - ✅ [bold green]Filled object column 'Name' missing with mode='Amelia Harris'[/bold green]
+2025-11-07 14:55:39,403 - INFO - ✅ [bold green]Dropped 0 duplicate rows[/bold green]
+2025-11-07 14:55:39,410 - INFO - ✅ [bold green]Data automatically cleaned and displayed.[/bold green]
+2025-11-07 14:55:48,826 - INFO - ✅ [bold green]Analyzing dataframe with LLM and generating visualizations...[/bold green]
+2025-11-07 14:55:48,831 - INFO - ✅ [bold green]✅ Sending prompt to Gemini for visualization analysis...[/bold green]
+2025-11-07 14:56:29,731 - INFO - ✅ [bold green]✅ Received response from Gemini.[/bold green]
+2025-11-07 14:56:29,733 - INFO - ✅ [bold green]GeminiAnalyzer suggested 25 chart(s).[/bold green]
+2025-11-07 14:56:29,739 - INFO - ✅ [bold green]Visualization folder created: output\employees\employees_visuals_2025-11-07_14-56-29[/bold green]
+2025-11-07 14:56:29,780 - ERROR - 💥 [bold red]Exception:[/bold red] 💥 Error in chart generation (Bar): 'Column not found: Count of Employees'
+Traceback (most recent call last):
+  File "C:\Users\DhenuDuraisamy\OneDrive - ValueMomentum, Inc\DataWeaver_MVC\view\dashboard_view.py", line 52, in generate_and_save_chart
+    grouped = df.groupby(x, dropna=False)[y].mean().sort_values(ascending=False)
+              ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\groupby\generic.py", line 1951, in __getitem__
+    return super().__getitem__(key)
+           ~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\base.py", line 245, in __getitem__
+    raise KeyError(f"Column not found: {key}")
+KeyError: 'Column not found: Count of Employees'
+2025-11-07 14:56:30,263 - INFO - ✅ [bold green]✅ Saved chart: output\employees\employees_visuals_2025-11-07_14-56-29\Department__Percentage of Employees__Pie__2025-11-07_14-56-29.png[/bold green]
+2025-11-07 14:56:30,497 - INFO - ✅ [bold green]✅ Saved chart: output\employees\employees_visuals_2025-11-07_14-56-29\Salary____Histogram__2025-11-07_14-56-30.png[/bold green]
+2025-11-07 14:56:30,509 - WARNING - ⚠️ [yellow]⚠️ Skipping chart generation for unsupported type: Box[/yellow]
+2025-11-07 14:56:30,519 - ERROR - 💥 [bold red]Exception:[/bold red] 💥 Error in chart generation (Bar): 'Column not found: Average Salary'
+Traceback (most recent call last):
+  File "C:\Users\DhenuDuraisamy\OneDrive - ValueMomentum, Inc\DataWeaver_MVC\view\dashboard_view.py", line 52, in generate_and_save_chart
+    grouped = df.groupby(x, dropna=False)[y].mean().sort_values(ascending=False)
+              ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\groupby\generic.py", line 1951, in __getitem__
+    return super().__getitem__(key)
+           ~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\base.py", line 245, in __getitem__
+    raise KeyError(f"Column not found: {key}")
+KeyError: 'Column not found: Average Salary'
+2025-11-07 14:56:30,915 - INFO - ✅ [bold green]✅ Saved chart: output\employees\employees_visuals_2025-11-07_14-56-29\Department__Salary__Box__2025-11-07_14-56-30.png[/bold green]
+2025-11-07 14:56:30,930 - ERROR - 💥 [bold red]Exception:[/bold red] 💥 Error in chart generation (Line): 'Joining_Year'
+Traceback (most recent call last):
+  File "C:\Users\DhenuDuraisamy\OneDrive - ValueMomentum, Inc\DataWeaver_MVC\view\dashboard_view.py", line 35, in generate_and_save_chart
+    line_data = df.groupby(x, dropna=False)[y].mean().reset_index()
+                ~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\frame.py", line 9210, in groupby
+    return DataFrameGroupBy(
+        obj=self,
+    ...<7 lines>...
+        dropna=dropna,
+    )
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\groupby\groupby.py", line 1331, in __init__
+    grouper, exclusions, obj = get_grouper(
+                               ~~~~~~~~~~~^
+        obj,
+        ^^^^
+    ...<5 lines>...
+        dropna=self.dropna,
+        ^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\groupby\grouper.py", line 1043, in get_grouper
+    raise KeyError(gpr)
+KeyError: 'Joining_Year'
+2025-11-07 14:56:32,009 - INFO - ✅ [bold green]✅ Saved chart: output\employees\employees_visuals_2025-11-07_14-56-29\Joining_Date__Salary__Scatter__2025-11-07_14-56-31.png[/bold green]
+2025-11-07 14:56:32,702 - INFO - ✅ [bold green]✅ Saved chart: output\employees\employees_visuals_2025-11-07_14-56-29\Name__Salary__Bar__2025-11-07_14-56-32.png[/bold green]
+2025-11-07 14:56:32,715 - ERROR - 💥 [bold red]Exception:[/bold red] 💥 Error in chart generation (StackedBar): 'Joining_Year'
+Traceback (most recent call last):
+  File "C:\Users\DhenuDuraisamy\OneDrive - ValueMomentum, Inc\DataWeaver_MVC\view\dashboard_view.py", line 58, in generate_and_save_chart
+    pivot = df.pivot_table(index=x, columns=y, aggfunc='size', fill_value=0)
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\frame.py", line 9536, in pivot_table
+    return pivot_table(
+        self,
+    ...<9 lines>...
+        sort=sort,
+    )
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\reshape\pivot.py", line 102, in pivot_table
+    table = __internal_pivot_table(
+        data,
+    ...<9 lines>...
+        sort,
+    )
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\reshape\pivot.py", line 172, in __internal_pivot_table
+    grouped = data.groupby(keys, observed=observed_bool, sort=sort, dropna=dropna)
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\frame.py", line 9210, in groupby
+    return DataFrameGroupBy(
+        obj=self,
+    ...<7 lines>...
+        dropna=dropna,
+    )
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\groupby\groupby.py", line 1331, in __init__
+    grouper, exclusions, obj = get_grouper(
+                               ~~~~~~~~~~~^
+        obj,
+        ^^^^
+    ...<5 lines>...
+        dropna=self.dropna,
+        ^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\groupby\grouper.py", line 1043, in get_grouper
+    raise KeyError(gpr)
+KeyError: 'Joining_Year'
+2025-11-07 14:56:33,839 - ERROR - 💥 [bold red]Exception:[/bold red] 💥 Error in chart generation (Area): 'Joining_Year'
+Traceback (most recent call last):
+  File "C:\Users\DhenuDuraisamy\OneDrive - ValueMomentum, Inc\DataWeaver_MVC\view\dashboard_view.py", line 130, in generate_and_save_chart
+    df_sorted = df.sort_values(by=x)
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\frame.py", line 7211, in sort_values
+    k = self._get_label_or_level_values(by[0], axis=axis)
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\generic.py", line 1914, in _get_label_or_level_values
+    raise KeyError(key)
+KeyError: 'Joining_Year'
+2025-11-07 14:56:34,554 - INFO - ✅ [bold green]✅ Saved chart: output\employees\employees_visuals_2025-11-07_14-56-29\Department____Countplot__2025-11-07_14-56-34.png[/bold green]
+2025-11-07 14:56:34,563 - ERROR - 💥 [bold red]Exception:[/bold red] 💥 Error in chart generation (Line): 'Joining_Year'
+Traceback (most recent call last):
+  File "C:\Users\DhenuDuraisamy\OneDrive - ValueMomentum, Inc\DataWeaver_MVC\view\dashboard_view.py", line 35, in generate_and_save_chart
+    line_data = df.groupby(x, dropna=False)[y].mean().reset_index()
+                ~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\frame.py", line 9210, in groupby
+    return DataFrameGroupBy(
+        obj=self,
+    ...<7 lines>...
+        dropna=dropna,
+    )
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\groupby\groupby.py", line 1331, in __init__
+    grouper, exclusions, obj = get_grouper(
+                               ~~~~~~~~~~~^
+        obj,
+        ^^^^
+    ...<5 lines>...
+        dropna=self.dropna,
+        ^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\groupby\grouper.py", line 1043, in get_grouper
+    raise KeyError(gpr)
+KeyError: 'Joining_Year'
+2025-11-07 14:56:35,354 - INFO - ✅ [bold green]✅ Saved chart: output\employees\employees_visuals_2025-11-07_14-56-29\Joining_Year__Department__Heatmap__2025-11-07_14-56-35.png[/bold green]
+2025-11-07 14:56:35,362 - ERROR - 💥 [bold red]Exception:[/bold red] 💥 Error in chart generation (Bar): 'Column not found: Total Salary Expenditure'
+Traceback (most recent call last):
+  File "C:\Users\DhenuDuraisamy\OneDrive - ValueMomentum, Inc\DataWeaver_MVC\view\dashboard_view.py", line 52, in generate_and_save_chart
+    grouped = df.groupby(x, dropna=False)[y].mean().sort_values(ascending=False)
+              ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\groupby\generic.py", line 1951, in __getitem__
+    return super().__getitem__(key)
+           ~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\base.py", line 245, in __getitem__
+    raise KeyError(f"Column not found: {key}")
+KeyError: 'Column not found: Total Salary Expenditure'
+2025-11-07 14:56:35,510 - ERROR - 💥 [bold red]Exception:[/bold red] 💥 Error in chart generation (Bar): 'Joining_Month'
+Traceback (most recent call last):
+  File "C:\Users\DhenuDuraisamy\OneDrive - ValueMomentum, Inc\DataWeaver_MVC\view\dashboard_view.py", line 52, in generate_and_save_chart
+    grouped = df.groupby(x, dropna=False)[y].mean().sort_values(ascending=False)
+              ~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\frame.py", line 9210, in groupby
+    return DataFrameGroupBy(
+        obj=self,
+    ...<7 lines>...
+        dropna=dropna,
+    )
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\groupby\groupby.py", line 1331, in __init__
+    grouper, exclusions, obj = get_grouper(
+                               ~~~~~~~~~~~^
+        obj,
+        ^^^^
+    ...<5 lines>...
+        dropna=self.dropna,
+        ^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\groupby\grouper.py", line 1043, in get_grouper
+    raise KeyError(gpr)
+KeyError: 'Joining_Month'
+2025-11-07 14:56:36,017 - ERROR - 💥 [bold red]Exception:[/bold red] 💥 Error in chart generation (Line): 'Joining_Month_Year'
+Traceback (most recent call last):
+  File "C:\Users\DhenuDuraisamy\OneDrive - ValueMomentum, Inc\DataWeaver_MVC\view\dashboard_view.py", line 35, in generate_and_save_chart
+    line_data = df.groupby(x, dropna=False)[y].mean().reset_index()
+                ~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\frame.py", line 9210, in groupby
+    return DataFrameGroupBy(
+        obj=self,
+    ...<7 lines>...
+        dropna=dropna,
+    )
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\groupby\groupby.py", line 1331, in __init__
+    grouper, exclusions, obj = get_grouper(
+                               ~~~~~~~~~~~^
+        obj,
+        ^^^^
+    ...<5 lines>...
+        dropna=self.dropna,
+        ^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\groupby\grouper.py", line 1043, in get_grouper
+    raise KeyError(gpr)
+KeyError: 'Joining_Month_Year'
+2025-11-07 14:56:36,814 - INFO - ✅ [bold green]✅ Saved chart: output\employees\employees_visuals_2025-11-07_14-56-29\Numeric_Features__Numeric_Features__Heatmap__2025-11-07_14-56-36.png[/bold green]
+2025-11-07 14:56:36,824 - ERROR - 💥 [bold red]Exception:[/bold red] 💥 Error in chart generation (Box): Could not interpret value `Joining_Year` for `x`. An entry with this name does not appear in `data`.
+Traceback (most recent call last):
+  File "C:\Users\DhenuDuraisamy\OneDrive - ValueMomentum, Inc\DataWeaver_MVC\view\dashboard_view.py", line 116, in generate_and_save_chart
+    sns.boxplot(data=df, x=x, y=y, ax=ax)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\seaborn\categorical.py", line 1597, in boxplot
+    p = _CategoricalPlotter(
+        data=data,
+    ...<4 lines>...
+        legend=legend,
+    )
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\seaborn\categorical.py", line 67, in __init__
+    super().__init__(data=data, variables=variables)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\seaborn\_base.py", line 634, in __init__
+    self.assign_variables(data, variables)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\seaborn\_base.py", line 679, in assign_variables
+    plot_data = PlotData(data, variables)
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\seaborn\_core\data.py", line 58, in __init__
+    frame, names, ids = self._assign_variables(data, variables)
+                        ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\seaborn\_core\data.py", line 232, in _assign_variables
+    raise ValueError(err)
+ValueError: Could not interpret value `Joining_Year` for `x`. An entry with this name does not appear in `data`.
+2025-11-07 14:56:37,492 - INFO - ✅ [bold green]✅ Saved chart: output\employees\employees_visuals_2025-11-07_14-56-29\Department__Salary__StackedBar__2025-11-07_14-56-37.png[/bold green]
+2025-11-07 14:56:37,500 - ERROR - 💥 [bold red]Exception:[/bold red] 💥 Error in chart generation (Line): 'Joining_Year'
+Traceback (most recent call last):
+  File "C:\Users\DhenuDuraisamy\OneDrive - ValueMomentum, Inc\DataWeaver_MVC\view\dashboard_view.py", line 35, in generate_and_save_chart
+    line_data = df.groupby(x, dropna=False)[y].mean().reset_index()
+                ~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\frame.py", line 9210, in groupby
+    return DataFrameGroupBy(
+        obj=self,
+    ...<7 lines>...
+        dropna=dropna,
+    )
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\groupby\groupby.py", line 1331, in __init__
+    grouper, exclusions, obj = get_grouper(
+                               ~~~~~~~~~~~^
+        obj,
+        ^^^^
+    ...<5 lines>...
+        dropna=self.dropna,
+        ^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\groupby\grouper.py", line 1043, in get_grouper
+    raise KeyError(gpr)
+KeyError: 'Joining_Year'
+2025-11-07 14:56:38,033 - ERROR - 💥 [bold red]Exception:[/bold red] 💥 Error in chart generation (Area): 'Joining_Year'
+Traceback (most recent call last):
+  File "C:\Users\DhenuDuraisamy\OneDrive - ValueMomentum, Inc\DataWeaver_MVC\view\dashboard_view.py", line 130, in generate_and_save_chart
+    df_sorted = df.sort_values(by=x)
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\frame.py", line 7211, in sort_values
+    k = self._get_label_or_level_values(by[0], axis=axis)
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\generic.py", line 1914, in _get_label_or_level_values
+    raise KeyError(key)
+KeyError: 'Joining_Year'
+2025-11-07 14:56:38,522 - ERROR - 💥 [bold red]Exception:[/bold red] 💥 Error in chart generation (Countplot): Could not interpret value `Joining_Year` for `x`. An entry with this name does not appear in `data`.
+Traceback (most recent call last):
+  File "C:\Users\DhenuDuraisamy\OneDrive - ValueMomentum, Inc\DataWeaver_MVC\view\dashboard_view.py", line 136, in generate_and_save_chart
+    sns.countplot(data=df, x=x, ax=ax)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\seaborn\categorical.py", line 2631, in countplot
+    p = _CategoricalAggPlotter(
+        data=data,
+    ...<4 lines>...
+        legend=legend,
+    )
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\seaborn\categorical.py", line 67, in __init__
+    super().__init__(data=data, variables=variables)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\seaborn\_base.py", line 634, in __init__
+    self.assign_variables(data, variables)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\seaborn\_base.py", line 679, in assign_variables
+    plot_data = PlotData(data, variables)
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\seaborn\_core\data.py", line 58, in __init__
+    frame, names, ids = self._assign_variables(data, variables)
+                        ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\seaborn\_core\data.py", line 232, in _assign_variables
+    raise ValueError(err)
+ValueError: Could not interpret value `Joining_Year` for `x`. An entry with this name does not appear in `data`.
+2025-11-07 14:56:38,930 - ERROR - 💥 [bold red]Exception:[/bold red] 💥 Error in chart generation (Bar): 'Column not found: Median Salary'
+Traceback (most recent call last):
+  File "C:\Users\DhenuDuraisamy\OneDrive - ValueMomentum, Inc\DataWeaver_MVC\view\dashboard_view.py", line 52, in generate_and_save_chart
+    grouped = df.groupby(x, dropna=False)[y].mean().sort_values(ascending=False)
+              ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\groupby\generic.py", line 1951, in __getitem__
+    return super().__getitem__(key)
+           ~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\base.py", line 245, in __getitem__
+    raise KeyError(f"Column not found: {key}")
+KeyError: 'Column not found: Median Salary'
+2025-11-07 14:56:39,075 - ERROR - 💥 [bold red]Exception:[/bold red] 💥 Error in chart generation (Scatter): Could not interpret value `Tenure_in_Years` for `x`. An entry with this name does not appear in `data`.
+Traceback (most recent call last):
+  File "C:\Users\DhenuDuraisamy\OneDrive - ValueMomentum, Inc\DataWeaver_MVC\view\dashboard_view.py", line 85, in generate_and_save_chart
+    sns.scatterplot(data=df, x=x, y=y, ax=ax)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\seaborn\relational.py", line 615, in scatterplot
+    p = _ScatterPlotter(
+        data=data,
+        variables=dict(x=x, y=y, hue=hue, size=size, style=style),
+        legend=legend
+    )
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\seaborn\relational.py", line 396, in __init__
+    super().__init__(data=data, variables=variables)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\seaborn\_base.py", line 634, in __init__
+    self.assign_variables(data, variables)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\seaborn\_base.py", line 679, in assign_variables
+    plot_data = PlotData(data, variables)
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\seaborn\_core\data.py", line 58, in __init__
+    frame, names, ids = self._assign_variables(data, variables)
+                        ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\seaborn\_core\data.py", line 232, in _assign_variables
+    raise ValueError(err)
+ValueError: Could not interpret value `Tenure_in_Years` for `x`. An entry with this name does not appear in `data`.
+2025-11-07 14:56:39,251 - INFO - ✅ [bold green]Generated and saved 9 charts.[/bold green]
+2025-11-07 14:56:39,253 - INFO - ✅ [bold green]✅ Generated 9 charts:[/bold green]
+2025-11-07 14:56:39,671 - INFO - ✅ [bold green] - Department__Percentage of Employees__Pie__2025-11-07_14-56-29.png[/bold green]
+2025-11-07 14:56:39,675 - INFO - ✅ [bold green] - Salary____Histogram__2025-11-07_14-56-30.png[/bold green]
+2025-11-07 14:56:39,678 - INFO - ✅ [bold green] - Department__Salary__Box__2025-11-07_14-56-30.png[/bold green]
+2025-11-07 14:56:39,682 - INFO - ✅ [bold green] - Joining_Date__Salary__Scatter__2025-11-07_14-56-31.png[/bold green]
+2025-11-07 14:56:39,685 - INFO - ✅ [bold green] - Name__Salary__Bar__2025-11-07_14-56-32.png[/bold green]
+2025-11-07 15:00:03,133 - INFO - ✅ [bold green]User requested chart: Line (Department vs Salary)[/bold green]
+2025-11-07 15:00:03,362 - INFO - ✅ [bold green]✅ Saved chart: output\employees\employees_user_visuals_2025-11-07_15-00-03\Department__Salary__Line__2025-11-07_15-00-03.png[/bold green]
+2025-11-07 15:00:03,365 - INFO - ✅ [bold green]User chart generated: output\employees\employees_user_visuals_2025-11-07_15-00-03\Department__Salary__Line__2025-11-07_15-00-03.png[/bold green]
+2025-11-07 15:00:03,367 - INFO - ✅ [bold green]✅ User chart saved: output\employees\employees_user_visuals_2025-11-07_15-00-03\Department__Salary__Line__2025-11-07_15-00-03.png[/bold green]
+2025-11-07 15:01:11,674 - INFO - ✅ [bold green]Generated summary statistics.[/bold green]
+2025-11-07 15:01:11,695 - INFO - ✅ [bold green]Saved cleaned data to output\employees\employees__cleaned__2025-11-07_15-01-11.csv[/bold green]
+2025-11-07 15:01:12,861 - INFO - ✅ [bold green]Saved summary Excel to output\employees\employees__summary__2025-11-07_15-01-11.xlsx[/bold green]
+2025-11-07 15:01:12,864 - INFO - ✅ [bold green]Saved summary JSON to output\employees\employees__summary__2025-11-07_15-01-11.json[/bold green]
+2025-11-07 15:01:12,869 - INFO - ✅ [bold green]Exported: cleaned->output\employees\employees__cleaned__2025-11-07_15-01-11.csv, summary->output\employees\employees__summary__2025-11-07_15-01-11.xlsx[/bold green]

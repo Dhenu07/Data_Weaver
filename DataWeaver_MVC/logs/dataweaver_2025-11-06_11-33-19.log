@@ -1,0 +1,49 @@
+2025-11-06 11:33:19,512 - INFO - Session started: 2025-11-06 11:33:19
+2025-11-06 11:33:19,514 - INFO - Log file created at: logs\dataweaver_2025-11-06_11-33-19.log
+2025-11-06 11:33:19,517 - INFO - ✅ [bold green]ReportGenerator initialized with output directory: output[/bold green]
+2025-11-06 11:33:19,518 - INFO - ✅ [bold green]Starting DataWeaver (MVC)...[/bold green]
+2025-11-06 11:33:28,004 - INFO - ✅ [bold green]Loaded file sales.xlsx with shape (30, 7)[/bold green]
+2025-11-06 11:33:28,009 - INFO - ✅ [bold green]Loaded file: C:/Users/DhenuDuraisamy/OneDrive - ValueMomentum, Inc/DataWeaver_MVC/data/sales.xlsx[/bold green]
+2025-11-06 11:33:31,571 - INFO - ✅ [bold green]Column 'Sales' casted to numeric (converted 28).[/bold green]
+2025-11-06 11:33:31,574 - INFO - ✅ [bold green]Column 'Quantity' casted to numeric (converted 29).[/bold green]
+2025-11-06 11:33:31,581 - INFO - ✅ [bold green]Column 'Order_Date' parsed as datetime (converted 30).[/bold green]
+2025-11-06 11:33:31,586 - INFO - ✅ [bold green]Column 'Profit' casted to numeric (converted 28).[/bold green]
+2025-11-06 11:33:31,595 - INFO - ✅ [bold green]Filled numeric column 'Sales' missing with mean=936.0714285714286[/bold green]
+2025-11-06 11:33:31,600 - INFO - ✅ [bold green]Filled numeric column 'Quantity' missing with mean=3.586206896551724[/bold green]
+2025-11-06 11:33:31,604 - INFO - ✅ [bold green]Filled numeric column 'Profit' missing with mean=236.78571428571428[/bold green]
+2025-11-06 11:33:31,609 - INFO - ✅ [bold green]Dropped 0 duplicate rows[/bold green]
+2025-11-06 11:33:31,617 - INFO - ✅ [bold green]Data cleaned.[/bold green]
+2025-11-06 11:33:34,003 - INFO - ✅ [bold green]Generated summary statistics.[/bold green]
+2025-11-06 11:33:34,008 - INFO - ✅ [bold green]Summary generated.[/bold green]
+2025-11-06 11:33:37,707 - INFO - ✅ [bold green]Analyzing dataframe with LLM and generating visualizations...[/bold green]
+2025-11-06 11:33:37,715 - INFO - ✅ [bold green]Sending prompt to LLM for visualization suggestions.[/bold green]
+2025-11-06 11:33:37,718 - ERROR - 💥 [bold red]Exception:[/bold red] 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+Traceback (most recent call last):
+  File "C:\Users\DhenuDuraisamy\OneDrive - ValueMomentum, Inc\DataWeaver_MVC\model\llm_analyzer.py", line 67, in analyze_dataframe
+    response = openai.ChatCompletion.create(
+        model=self.model_name,
+    ...<5 lines>...
+        max_tokens=500
+    )
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\openai\lib\_old_api.py", line 39, in __call__
+    raise APIRemovedInV1(symbol=self._symbol)
+openai.lib._old_api.APIRemovedInV1: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2025-11-06 11:33:37,787 - WARNING - ⚠️ [yellow]No chart suggestions from LLMAnalyzer.[/yellow]
+2025-11-06 11:33:37,789 - INFO - ✅ [bold green]⚠️ No charts were generated.[/bold green]

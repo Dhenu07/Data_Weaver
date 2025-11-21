@@ -1,0 +1,60 @@
+2025-11-06 11:39:03,342 - INFO - Session started: 2025-11-06 11:39:03
+2025-11-06 11:39:03,344 - INFO - Log file created at: logs\dataweaver_2025-11-06_11-39-03.log
+2025-11-06 11:39:03,354 - INFO - ✅ [bold green]ReportGenerator initialized with output directory: output[/bold green]
+2025-11-06 11:39:03,358 - INFO - ✅ [bold green]Starting DataWeaver (MVC)...[/bold green]
+2025-11-06 11:39:17,568 - INFO - ✅ [bold green]Loaded file sales.xlsx with shape (30, 7)[/bold green]
+2025-11-06 11:39:17,573 - INFO - ✅ [bold green]Loaded file: C:/Users/DhenuDuraisamy/OneDrive - ValueMomentum, Inc/DataWeaver_MVC/data/sales.xlsx[/bold green]
+2025-11-06 11:39:19,186 - INFO - ✅ [bold green]Column 'Sales' casted to numeric (converted 28).[/bold green]
+2025-11-06 11:39:19,190 - INFO - ✅ [bold green]Column 'Quantity' casted to numeric (converted 29).[/bold green]
+2025-11-06 11:39:19,196 - INFO - ✅ [bold green]Column 'Order_Date' parsed as datetime (converted 30).[/bold green]
+2025-11-06 11:39:19,200 - INFO - ✅ [bold green]Column 'Profit' casted to numeric (converted 28).[/bold green]
+2025-11-06 11:39:19,204 - INFO - ✅ [bold green]Filled numeric column 'Sales' missing with mean=936.0714285714286[/bold green]
+2025-11-06 11:39:19,206 - INFO - ✅ [bold green]Filled numeric column 'Quantity' missing with mean=3.586206896551724[/bold green]
+2025-11-06 11:39:19,212 - INFO - ✅ [bold green]Filled numeric column 'Profit' missing with mean=236.78571428571428[/bold green]
+2025-11-06 11:39:19,227 - INFO - ✅ [bold green]Dropped 0 duplicate rows[/bold green]
+2025-11-06 11:39:19,246 - INFO - ✅ [bold green]Data cleaned.[/bold green]
+2025-11-06 11:39:20,988 - INFO - ✅ [bold green]Generated summary statistics.[/bold green]
+2025-11-06 11:39:20,994 - INFO - ✅ [bold green]Summary generated.[/bold green]
+2025-11-06 11:39:25,796 - INFO - ✅ [bold green]Analyzing dataframe with LLM and generating visualizations...[/bold green]
+2025-11-06 11:39:25,799 - INFO - ✅ [bold green]Sending prompt to LLM for visualization suggestions.[/bold green]
+2025-11-06 11:39:26,861 - ERROR - 💥 [bold red]Exception:[/bold red] Incorrect API key provided: AIzaSyDh***************************tn0Y. You can find your API key at https://platform.openai.com/account/api-keys.
+Traceback (most recent call last):
+  File "C:\Users\DhenuDuraisamy\OneDrive - ValueMomentum, Inc\DataWeaver_MVC\model\llm_analyzer.py", line 67, in analyze_dataframe
+    response = openai.ChatCompletion.create(
+        model=self.model_name,
+    ...<5 lines>...
+        max_tokens=500
+    )
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\openai\api_resources\chat_completion.py", line 25, in create
+    return super().create(*args, **kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\openai\api_resources\abstract\engine_api_resource.py", line 153, in create
+    response, _, api_key = requestor.request(
+                           ~~~~~~~~~~~~~~~~~^
+        "post",
+        ^^^^^^^
+    ...<5 lines>...
+        request_timeout=request_timeout,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\openai\api_requestor.py", line 298, in request
+    resp, got_stream = self._interpret_response(result, stream)
+                       ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\openai\api_requestor.py", line 700, in _interpret_response
+    self._interpret_response_line(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        result.content.decode("utf-8"),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        stream=False,
+        ^^^^^^^^^^^^^
+    ),
+    ^
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\openai\api_requestor.py", line 765, in _interpret_response_line
+    raise self.handle_error_response(
+        rbody, rcode, resp.data, rheaders, stream_error=stream_error
+    )
+openai.error.AuthenticationError: Incorrect API key provided: AIzaSyDh***************************tn0Y. You can find your API key at https://platform.openai.com/account/api-keys.
+2025-11-06 11:39:27,080 - WARNING - ⚠️ [yellow]No chart suggestions from LLMAnalyzer.[/yellow]
+2025-11-06 11:39:27,082 - INFO - ✅ [bold green]⚠️ No charts were generated.[/bold green]

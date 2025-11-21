@@ -1,0 +1,101 @@
+2025-11-06 12:10:45,182 - INFO - Session started: 2025-11-06 12:10:45
+2025-11-06 12:10:45,184 - INFO - Log file created at: logs\dataweaver_2025-11-06_12-10-45.log
+2025-11-06 12:10:45,187 - INFO - ✅ [bold green]ReportGenerator initialized with output directory: output[/bold green]
+2025-11-06 12:10:45,189 - INFO - ✅ [bold green]Starting DataWeaver (MVC)...[/bold green]
+2025-11-06 12:10:53,936 - INFO - ✅ [bold green]Loaded file sales.xlsx with shape (30, 7)[/bold green]
+2025-11-06 12:10:53,942 - INFO - ✅ [bold green]Loaded file: C:/Users/DhenuDuraisamy/OneDrive - ValueMomentum, Inc/DataWeaver_MVC/data/sales.xlsx[/bold green]
+2025-11-06 12:10:55,533 - INFO - ✅ [bold green]Column 'Sales' casted to numeric (converted 28).[/bold green]
+2025-11-06 12:10:55,538 - INFO - ✅ [bold green]Column 'Quantity' casted to numeric (converted 29).[/bold green]
+2025-11-06 12:10:55,546 - INFO - ✅ [bold green]Column 'Order_Date' parsed as datetime (converted 30).[/bold green]
+2025-11-06 12:10:55,551 - INFO - ✅ [bold green]Column 'Profit' casted to numeric (converted 28).[/bold green]
+2025-11-06 12:10:55,557 - INFO - ✅ [bold green]Filled numeric column 'Sales' missing with mean=936.0714285714286[/bold green]
+2025-11-06 12:10:55,561 - INFO - ✅ [bold green]Filled numeric column 'Quantity' missing with mean=3.586206896551724[/bold green]
+2025-11-06 12:10:55,567 - INFO - ✅ [bold green]Filled numeric column 'Profit' missing with mean=236.78571428571428[/bold green]
+2025-11-06 12:10:55,571 - INFO - ✅ [bold green]Dropped 0 duplicate rows[/bold green]
+2025-11-06 12:10:55,580 - INFO - ✅ [bold green]Data cleaned.[/bold green]
+2025-11-06 12:10:59,101 - INFO - ✅ [bold green]Generated summary statistics.[/bold green]
+2025-11-06 12:10:59,109 - INFO - ✅ [bold green]Summary generated.[/bold green]
+2025-11-06 12:11:02,107 - INFO - ✅ [bold green]Analyzing dataframe with LLM and generating visualizations...[/bold green]
+2025-11-06 12:11:02,111 - INFO - ✅ [bold green]✅ Sending prompt to Gemini for visualization analysis...[/bold green]
+2025-11-06 12:11:21,838 - INFO - ✅ [bold green]✅ Received response from Gemini.[/bold green]
+2025-11-06 12:11:21,841 - INFO - ✅ [bold green]GeminiAnalyzer suggested 7 chart(s).[/bold green]
+2025-11-06 12:11:21,847 - INFO - ✅ [bold green]Visualization folder created: output\sales2025-11-06_12-11-21\sales_visuals_2025-11-06_12-11-21[/bold green]
+2025-11-06 12:11:22,409 - INFO - ✅ [bold green]Saved chart output\sales2025-11-06_12-11-21\sales_visuals_2025-11-06_12-11-21\Region__Sales__Bar__2025-11-06_12-11-21.png[/bold green]
+2025-11-06 12:11:22,516 - INFO - ✅ [bold green]Saved chart output\sales2025-11-06_12-11-21\sales_visuals_2025-11-06_12-11-21\Product__Sales__Bar__2025-11-06_12-11-22.png[/bold green]
+2025-11-06 12:11:22,599 - INFO - ✅ [bold green]Saved chart output\sales2025-11-06_12-11-21\sales_visuals_2025-11-06_12-11-21\Product__Sales__Pie__2025-11-06_12-11-22.png[/bold green]
+2025-11-06 12:11:22,729 - INFO - ✅ [bold green]Saved chart output\sales2025-11-06_12-11-21\sales_visuals_2025-11-06_12-11-21\Sales____Histogram__2025-11-06_12-11-22.png[/bold green]
+2025-11-06 12:11:22,857 - INFO - ✅ [bold green]Saved chart output\sales2025-11-06_12-11-21\sales_visuals_2025-11-06_12-11-21\Quantity__Sales__Scatter__2025-11-06_12-11-22.png[/bold green]
+2025-11-06 12:11:22,979 - INFO - ✅ [bold green]Saved chart output\sales2025-11-06_12-11-21\sales_visuals_2025-11-06_12-11-21\Region__Quantity__Bar__2025-11-06_12-11-22.png[/bold green]
+2025-11-06 12:11:23,006 - ERROR - 💥 [bold red]Exception:[/bold red] agg function failed [how->mean,dtype->object]
+Traceback (most recent call last):
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\groupby\groupby.py", line 1944, in _agg_py_fallback
+    res_values = self._grouper.agg_series(ser, alt, preserve_dtype=True)
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\groupby\ops.py", line 873, in agg_series
+    result = self._aggregate_series_pure_python(obj, func)
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\groupby\ops.py", line 894, in _aggregate_series_pure_python
+    res = func(group)
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\groupby\groupby.py", line 2461, in <lambda>
+    alt=lambda x: Series(x, copy=False).mean(numeric_only=numeric_only),
+                  ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\series.py", line 6570, in mean
+    return NDFrame.mean(self, axis, skipna, numeric_only, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\generic.py", line 12485, in mean
+    return self._stat_function(
+           ~~~~~~~~~~~~~~~~~~~^
+        "mean", nanops.nanmean, axis, skipna, numeric_only, **kwargs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\generic.py", line 12442, in _stat_function
+    return self._reduce(
+           ~~~~~~~~~~~~^
+        func, name=name, axis=axis, skipna=skipna, numeric_only=numeric_only
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\series.py", line 6478, in _reduce
+    return op(delegate, skipna=skipna, **kwds)
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\nanops.py", line 147, in f
+    result = alt(values, axis=axis, skipna=skipna, **kwds)
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\nanops.py", line 404, in new_func
+    result = func(values, axis=axis, skipna=skipna, mask=mask, **kwargs)
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\nanops.py", line 720, in nanmean
+    the_sum = _ensure_numeric(the_sum)
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\nanops.py", line 1701, in _ensure_numeric
+    raise TypeError(f"Could not convert string '{x}' to numeric")
+TypeError: Could not convert string 'S003S007S011S015S019S023S027' to numeric
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\DhenuDuraisamy\OneDrive - ValueMomentum, Inc\DataWeaver_MVC\view\dashboard_view.py", line 31, in generate_and_save_chart
+    grouped = df.groupby(x, dropna=False)[y].mean().sort_values(ascending=False)
+              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\groupby\groupby.py", line 2459, in mean
+    result = self._cython_agg_general(
+        "mean",
+        alt=lambda x: Series(x, copy=False).mean(numeric_only=numeric_only),
+        numeric_only=numeric_only,
+    )
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\groupby\groupby.py", line 2005, in _cython_agg_general
+    new_mgr = data.grouped_reduce(array_func)
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\internals\base.py", line 367, in grouped_reduce
+    res = func(arr)
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\groupby\groupby.py", line 2002, in array_func
+    result = self._agg_py_fallback(how, values, ndim=data.ndim, alt=alt)
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\groupby\groupby.py", line 1948, in _agg_py_fallback
+    raise type(err)(msg) from err
+TypeError: agg function failed [how->mean,dtype->object]
+2025-11-06 12:11:25,635 - INFO - ✅ [bold green]Generated and saved 6 charts.[/bold green]
+2025-11-06 12:11:25,637 - INFO - ✅ [bold green]✅ Generated 6 charts:[/bold green]
+2025-11-06 12:11:26,032 - INFO - ✅ [bold green] - Region__Sales__Bar__2025-11-06_12-11-21.png[/bold green]
+2025-11-06 12:11:26,035 - INFO - ✅ [bold green] - Product__Sales__Bar__2025-11-06_12-11-22.png[/bold green]
+2025-11-06 12:11:26,037 - INFO - ✅ [bold green] - Product__Sales__Pie__2025-11-06_12-11-22.png[/bold green]
+2025-11-06 12:11:26,040 - INFO - ✅ [bold green] - Sales____Histogram__2025-11-06_12-11-22.png[/bold green]
+2025-11-06 12:11:26,043 - INFO - ✅ [bold green] - Quantity__Sales__Scatter__2025-11-06_12-11-22.png[/bold green]
+2025-11-06 12:11:40,330 - INFO - ✅ [bold green]Generated summary statistics.[/bold green]
+2025-11-06 12:11:40,368 - INFO - ✅ [bold green]Saved cleaned data to output\sales2025-11-06_12-11-40\sales__cleaned__2025-11-06_12-11-40.csv[/bold green]
+2025-11-06 12:11:40,507 - INFO - ✅ [bold green]Saved summary Excel to output\sales2025-11-06_12-11-40\sales__summary__2025-11-06_12-11-40.xlsx[/bold green]
+2025-11-06 12:11:40,512 - INFO - ✅ [bold green]Saved summary JSON to output\sales2025-11-06_12-11-40\sales__summary__2025-11-06_12-11-40.json[/bold green]
+2025-11-06 12:11:40,518 - INFO - ✅ [bold green]Exported: cleaned->output\sales2025-11-06_12-11-40\sales__cleaned__2025-11-06_12-11-40.csv, summary->output\sales2025-11-06_12-11-40\sales__summary__2025-11-06_12-11-40.xlsx[/bold green]

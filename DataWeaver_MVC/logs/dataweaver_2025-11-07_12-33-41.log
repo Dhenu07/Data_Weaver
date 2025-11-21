@@ -1,0 +1,12 @@
+2025-11-07 12:33:41,623 - INFO - Session started: 2025-11-07 12:33:41
+2025-11-07 12:33:41,625 - INFO - Log file created at: logs\dataweaver_2025-11-07_12-33-41.log
+2025-11-07 12:33:41,627 - INFO - ✅ [bold green]ReportGenerator initialized with output directory: output[/bold green]
+2025-11-07 12:33:41,628 - INFO - ✅ [bold green]Starting DataWeaver (MVC)...[/bold green]
+2025-11-07 12:33:55,007 - INFO - ✅ [bold green]Loaded file student.json with shape (30, 6)[/bold green]
+2025-11-07 12:33:55,008 - INFO - ✅ [bold green]Loaded file: C:/Users/DhenuDuraisamy/OneDrive - ValueMomentum, Inc/DataWeaver_MVC/data/student.json[/bold green]
+2025-11-07 12:33:55,025 - INFO - ✅ [bold green]Column 'Score' casted to numeric (converted 27).[/bold green]
+2025-11-07 12:33:55,031 - INFO - ✅ [bold green]Column 'Join_Year' casted to numeric (converted 30).[/bold green]
+2025-11-07 12:33:55,033 - INFO - ✅ [bold green]Filled numeric column 'Score' missing with mean=85.44444444444444[/bold green]
+2025-11-07 12:33:55,036 - INFO - ✅ [bold green]Filled object column 'Grade' missing with mode='A'[/bold green]
+2025-11-07 12:33:55,042 - INFO - ✅ [bold green]Dropped 0 duplicate rows[/bold green]
+2025-11-07 12:33:55,046 - INFO - ✅ [bold green]Data automatically cleaned and displayed.[/bold green]

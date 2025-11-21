@@ -1,0 +1,59 @@
+2025-11-06 11:44:26,843 - INFO - Session started: 2025-11-06 11:44:26
+2025-11-06 11:44:26,846 - INFO - Log file created at: logs\dataweaver_2025-11-06_11-44-26.log
+2025-11-06 11:44:26,855 - INFO - ✅ [bold green]ReportGenerator initialized with output directory: output[/bold green]
+2025-11-06 11:44:26,862 - INFO - ✅ [bold green]Starting DataWeaver (MVC)...[/bold green]
+2025-11-06 11:44:36,687 - INFO - ✅ [bold green]Loaded file sales.xlsx with shape (30, 7)[/bold green]
+2025-11-06 11:44:36,692 - INFO - ✅ [bold green]Loaded file: C:/Users/DhenuDuraisamy/OneDrive - ValueMomentum, Inc/DataWeaver_MVC/data/sales.xlsx[/bold green]
+2025-11-06 11:44:38,998 - INFO - ✅ [bold green]Column 'Sales' casted to numeric (converted 28).[/bold green]
+2025-11-06 11:44:39,002 - INFO - ✅ [bold green]Column 'Quantity' casted to numeric (converted 29).[/bold green]
+2025-11-06 11:44:39,013 - INFO - ✅ [bold green]Column 'Order_Date' parsed as datetime (converted 30).[/bold green]
+2025-11-06 11:44:39,020 - INFO - ✅ [bold green]Column 'Profit' casted to numeric (converted 28).[/bold green]
+2025-11-06 11:44:39,033 - INFO - ✅ [bold green]Filled numeric column 'Sales' missing with mean=936.0714285714286[/bold green]
+2025-11-06 11:44:39,037 - INFO - ✅ [bold green]Filled numeric column 'Quantity' missing with mean=3.586206896551724[/bold green]
+2025-11-06 11:44:39,040 - INFO - ✅ [bold green]Filled numeric column 'Profit' missing with mean=236.78571428571428[/bold green]
+2025-11-06 11:44:39,043 - INFO - ✅ [bold green]Dropped 0 duplicate rows[/bold green]
+2025-11-06 11:44:39,057 - INFO - ✅ [bold green]Data cleaned.[/bold green]
+2025-11-06 11:44:40,747 - INFO - ✅ [bold green]Generated summary statistics.[/bold green]
+2025-11-06 11:44:40,754 - INFO - ✅ [bold green]Summary generated.[/bold green]
+2025-11-06 11:44:43,478 - INFO - ✅ [bold green]Analyzing dataframe with LLM and generating visualizations...[/bold green]
+2025-11-06 11:44:43,482 - INFO - ✅ [bold green]Sending prompt to Gemini for visualization analysis...[/bold green]
+2025-11-06 11:44:44,224 - ERROR - 💥 [bold red]Exception:[/bold red] 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Traceback (most recent call last):
+  File "C:\Users\DhenuDuraisamy\OneDrive - ValueMomentum, Inc\DataWeaver_MVC\model\llm_analyzer.py", line 75, in analyze_dataframe
+    response = model.generate_content(prompt)
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\google\generativeai\generative_models.py", line 331, in generate_content
+    response = self._client.generate_content(
+        request,
+        **request_options,
+    )
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\google\ai\generativelanguage_v1beta\services\generative_service\client.py", line 835, in generate_content
+    response = rpc(
+        request,
+    ...<2 lines>...
+        metadata=metadata,
+    )
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\google\api_core\gapic_v1\method.py", line 131, in __call__
+    return wrapped_func(*args, **kwargs)
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\google\api_core\retry\retry_unary.py", line 294, in retry_wrapped_func
+    return retry_target(
+        target,
+    ...<3 lines>...
+        on_error=on_error,
+    )
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\google\api_core\retry\retry_unary.py", line 156, in retry_target
+    next_sleep = _retry_error_helper(
+        exc,
+    ...<6 lines>...
+        timeout,
+    )
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\google\api_core\retry\retry_base.py", line 214, in _retry_error_helper
+    raise final_exc from source_exc
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\google\api_core\retry\retry_unary.py", line 147, in retry_target
+    result = target()
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\google\api_core\timeout.py", line 130, in func_with_timeout
+    return func(*args, **kwargs)
+  File "C:\Users\DhenuDuraisamy\AppData\Local\Programs\Python\Python313\Lib\site-packages\google\api_core\grpc_helpers.py", line 77, in error_remapped_callable
+    raise exceptions.from_grpc_error(exc) from exc
+google.api_core.exceptions.NotFound: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-11-06 11:44:44,422 - WARNING - ⚠️ [yellow]No chart suggestions from LLMAnalyzer.[/yellow]
+2025-11-06 11:44:44,424 - INFO - ✅ [bold green]⚠️ No charts were generated.[/bold green]

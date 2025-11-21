@@ -1,0 +1,16 @@
+2025-11-07 12:37:05,559 - INFO - Session started: 2025-11-07 12:37:05
+2025-11-07 12:37:05,560 - INFO - Log file created at: logs\dataweaver_2025-11-07_12-37-05.log
+2025-11-07 12:37:05,562 - INFO - ✅ [bold green]ReportGenerator initialized with output directory: output[/bold green]
+2025-11-07 12:37:05,563 - INFO - ✅ [bold green]Starting DataWeaver (MVC)...[/bold green]
+2025-11-07 12:37:12,652 - INFO - ✅ [bold green]Loaded file student.json with shape (30, 6)[/bold green]
+2025-11-07 12:37:12,654 - INFO - ✅ [bold green]Loaded file: C:/Users/DhenuDuraisamy/OneDrive - ValueMomentum, Inc/DataWeaver_MVC/data/student.json[/bold green]
+2025-11-07 12:37:12,672 - INFO - ✅ [bold green]Column 'Score' casted to numeric (converted 27).[/bold green]
+2025-11-07 12:37:12,679 - INFO - ✅ [bold green]Column 'Join_Year' casted to numeric (converted 30).[/bold green]
+2025-11-07 12:37:12,686 - INFO - ✅ [bold green]Filled numeric column 'Score' missing with mean=85.44444444444444[/bold green]
+2025-11-07 12:37:12,691 - INFO - ✅ [bold green]Filled object column 'Grade' missing with mode='A'[/bold green]
+2025-11-07 12:37:12,695 - INFO - ✅ [bold green]Dropped 0 duplicate rows[/bold green]
+2025-11-07 12:37:12,704 - INFO - ✅ [bold green]Data automatically cleaned and displayed.[/bold green]
+2025-11-07 12:37:35,655 - INFO - ✅ [bold green]User requested chart: Line (Course vs Score)[/bold green]
+2025-11-07 12:37:35,811 - INFO - ✅ [bold green]✅ Saved chart: output\student\student_user_visuals_2025-11-07_12-37-35\Course__Score__Line__2025-11-07_12-37-35.png[/bold green]
+2025-11-07 12:37:35,813 - INFO - ✅ [bold green]User chart generated: output\student\student_user_visuals_2025-11-07_12-37-35\Course__Score__Line__2025-11-07_12-37-35.png[/bold green]
+2025-11-07 12:37:35,814 - INFO - ✅ [bold green]✅ User chart saved: output\student\student_user_visuals_2025-11-07_12-37-35\Course__Score__Line__2025-11-07_12-37-35.png[/bold green]

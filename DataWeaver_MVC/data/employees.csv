@@ -1,0 +1,31 @@
+Employee_ID,Name,Department,Joining_Date,Salary,Experience,Score
+E001,John Smith,Sales,2020-03-15,55000,3,87
+E002,Sara Khan,HR,2019-07-10,48000,4,92
+E003,Michael Lee,IT,2021-02-25,61000,2,88
+E004,Riya Patel,Finance,2018-11-05,72000,5,
+E005,David Miller,Sales,2020-09-18,53000,3,80
+E006,,IT,2022-01-07,60000,1,76
+E007,Emma Wilson,HR,,49000,4,85
+E008,Noah Brown,Sales,2020-06-12,52000,3,NaN
+E009,Ava Johnson,Finance,2019-05-20,,5,91
+E010,William Garcia,IT,2021-09-01,64000,2,83
+E011,Isabella Martinez,Sales,2020-03-15,57000,,88
+E012,Liam Anderson,Finance,2018-08-08,75000,5,94
+E013,Mia Thomas,HR,2021-10-10,50000,2,77
+E014,James Jackson,Sales,2020-02-20,56000,3,85
+E015,Charlotte White,IT,2022-05-05,62000,1,89
+E016,Amelia Harris,Finance,2017-09-09,78000,6,90
+E017,Lucas Martin,Sales,2020-12-12,54000,2,
+E018,Ethan Thompson,HR,2019-04-04,47000,4,83
+E019,Harper Garcia,IT,2021-01-01,61000,2,82
+E020,Evelyn Robinson,Finance,2018-03-03,70000,5,91
+E021,Oliver Clark,Sales,2020-07-07,56000,3,88
+E022,Sophia Rodriguez,IT,2022-08-08,65000,1,84
+E023,Benjamin Lewis,HR,2019-09-09,48000,4,79
+E024,Mason Lee,Finance,2018-10-10,72000,5,93
+E025,Elijah Walker,Sales,2020-11-11,51000,3,81
+E026,Emily Hall,IT,2021-12-12,60000,2,NaN
+E027,Michael King,Finance,2017-05-05,77000,6,95
+E028,Grace Scott,HR,2021-01-15,49000,2,80
+E029,Daniel Adams,Sales,,53000,3,85
+E030,Chloe Turner,Finance,2019-07-07,71000,4,88
